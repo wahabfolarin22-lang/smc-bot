@@ -14,8 +14,10 @@
  "GER40": {
   "last_brief": "2026-12-01",
   "h4_dir": "Bullish",
-  "zone": "Premium",
-  "alerts": {}
+  "zone": "Discount",
+  "alerts": {
+   "zone:Discount": "2026-12-01T15:28:39.224268+00:00"
+  }
  },
  "SP500": {
   "last_brief": "2026-12-01",
@@ -31,7 +33,7 @@
  },
  "XAGUSD": {
   "last_brief": "2026-12-01",
-  "h4_dir": "Bearish",
+  "h4_dir": "Bullish",
   "zone": "Premium",
   "alerts": {}
  },
