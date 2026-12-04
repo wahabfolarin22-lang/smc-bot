@@ -1,0 +1,17 @@
+A+ AGENT: 6 STEPS (the bias bot can stay switched off)
+
+1. Upload the folder smc_aplus_agent into your repo (next to smc_bias_bot).
+2. Create .github/workflows/aplus_agent.yml at the TOP of the repo (Add file > Create new file) and paste ROOT_WORKFLOW/aplus_agent.yml.
+3. Get a free Gemini key at aistudio.google.com (Get API key).
+4. Repo Settings > Secrets and variables > Actions. Add two NEW secrets:
+     GEMINI_API_KEY = your Gemini key
+     SMC_PROMPT     = the whole text of DO_NOT_UPLOAD_smc_prompt_AUTOMATED.txt  (keeps your prompt private)
+   Keep the two you already have: TELEGRAM_TOKEN and TELEGRAM_CHAT_ID.
+5. Actions > "A+ agent" > Run workflow > mode = ping. You should get a Telegram message saying Telegram and Gemini work.
+6. Run it again with mode = force to analyze all 7 pairs once. After that it runs by itself Mon-Fri, 09:00-17:00 London.
+
+IMPORTANT: if you set up an earlier version, UPDATE the secret SMC_PROMPT with the new text of DO_NOT_UPLOAD_smc_prompt_AUTOMATED.txt (Gemini now decides the H4 range and Premium/Discount by itself).
+
+PRICE ALERT: every "Level to Watch" Gemini gives is saved as a price alert. When price touches it, the agent asks Gemini again by itself.
+
+Do NOT upload the DO_NOT_UPLOAD file (the repo is public).
