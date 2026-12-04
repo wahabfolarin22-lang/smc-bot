@@ -1,0 +1,54 @@
+name: A+ agent
+on:
+  schedule:
+    # every 5 minutes, Monday to Friday, UTC hours 8-17 (covers London 09:00-17:00 in winter and summer).
+    # The code checks the exact London time and only works inside its window.
+    - cron: "3-58/5 8-17 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "run | force (scan all 7 now) | ping (test) | report (month so far)"
+        type: choice
+        options: [run, force, ping, report]
+        default: run
+
+defaults:
+  run:
+    working-directory: smc_aplus_agent
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aplus-agent
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: |
+          pip install -r requirements.txt
+          pip install tvdatafeed-enhanced || pip install git+https://github.com/rongardF/tvdatafeed.git
+      - name: Run the agent
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SMC_PROMPT: ${{ secrets.SMC_PROMPT }}
+          MODE: ${{ inputs.mode }}
+        run: python main.py
+      - name: Save state
+        run: |
+          git config user.name "aplus-agent"
+          git config user.email "aplus-agent@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || (git commit -m "update state" && git pull --rebase origin ${{ github.ref_name }} && git push)
