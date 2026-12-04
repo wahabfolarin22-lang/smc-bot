@@ -2,7 +2,7 @@
  "NAS100": {
   "last_brief": "2026-12-04",
   "h4_dir": "Bullish",
-  "zone": "Premium",
+  "zone": "Equilibrium (mid-range)",
   "alerts": {
    "tap:supply:27217.50000:27757.20000": "2026-12-04T13:12:48.531067+00:00"
   }
@@ -29,7 +29,7 @@
   "h4_dir": "Bearish",
   "zone": "Discount",
   "alerts": {
-   "sweep:BSL:7426.40000": "2026-12-02T15:16:41.471256+00:00"
+   "sweep:SSL:7305.80000": "2026-12-04T15:39:06.532514+00:00"
   }
  },
  "US30": {
