@@ -14,7 +14,7 @@ on:
 
 defaults:
   run:
-    working-directory: smc_aplus_agent
+    working-directory: smc_bias_bot/smc_aplus_agent
 
 permissions:
   contents: write
