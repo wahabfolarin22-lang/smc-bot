@@ -8,13 +8,13 @@
  "XAUUSD": {
   "last_brief": "2026-12-08",
   "h4_dir": "Bullish",
-  "zone": "Premium",
+  "zone": "Discount",
   "alerts": {}
  },
  "GER40": {
   "last_brief": "2026-12-08",
   "h4_dir": "Bullish",
-  "zone": "Equilibrium (mid-range)",
+  "zone": "Discount",
   "alerts": {}
  },
  "SP500": {
@@ -34,14 +34,14 @@
  "XAGUSD": {
   "last_brief": "2026-12-08",
   "h4_dir": "Bullish",
-  "zone": "Premium",
+  "zone": "Discount",
   "alerts": {
-   "zone:Discount": "2026-12-07T16:58:22.779958+00:00"
+   "zone:Discount": "2026-12-08T14:29:46.261086+00:00"
   }
  },
  "USDJPY": {
   "last_brief": "2026-12-08",
-  "h4_dir": "Bullish",
+  "h4_dir": "Bearish",
   "zone": "Equilibrium (mid-range)",
   "alerts": {
    "sweep:SSL:160.37400": "2026-12-07T10:42:18.577344+00:00"
