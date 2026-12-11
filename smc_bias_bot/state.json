@@ -1,6 +1,6 @@
 {
  "NAS100": {
-  "last_brief": "2026-12-10",
+  "last_brief": "2026-12-11",
   "h4_dir": "Bearish",
   "zone": "Discount",
   "alerts": {
@@ -8,7 +8,7 @@
   }
  },
  "XAUUSD": {
-  "last_brief": "2026-12-10",
+  "last_brief": "2026-12-11",
   "h4_dir": "Bullish",
   "zone": "Discount",
   "alerts": {
@@ -16,7 +16,7 @@
   }
  },
  "GER40": {
-  "last_brief": "2026-12-10",
+  "last_brief": "2026-12-11",
   "h4_dir": "Bullish",
   "zone": "Discount",
   "alerts": {
@@ -26,7 +26,7 @@
   }
  },
  "SP500": {
-  "last_brief": "2026-12-10",
+  "last_brief": "2026-12-11",
   "h4_dir": "Bearish",
   "zone": "Discount",
   "alerts": {
@@ -36,7 +36,7 @@
   }
  },
  "US30": {
-  "last_brief": "2026-12-10",
+  "last_brief": "2026-12-11",
   "h4_dir": "Bearish",
   "zone": "Discount",
   "alerts": {}
