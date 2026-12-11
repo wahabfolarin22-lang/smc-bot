@@ -42,7 +42,7 @@
   "alerts": {}
  },
  "XAGUSD": {
-  "last_brief": "2026-12-10",
+  "last_brief": "2026-12-11",
   "h4_dir": "Bullish",
   "zone": "Discount",
   "alerts": {
@@ -52,13 +52,10 @@
   }
  },
  "USDJPY": {
-  "last_brief": "2026-12-10",
+  "last_brief": "2026-12-11",
   "h4_dir": "Bullish",
   "zone": "Premium",
-  "alerts": {
-   "zone:Premium": "2026-12-09T09:46:48.225741+00:00",
-   "sweep:BSL:161.16800": "2026-12-09T09:46:48.225741+00:00"
-  }
+  "alerts": {}
  },
  "_meta": {}
 }
