@@ -1,22 +1,25 @@
 {
  "NAS100": {
-  "last_brief": "2026-12-16",
+  "last_brief": "2026-12-17",
   "h4_dir": "Bearish",
-  "zone": "Discount",
-  "alerts": {}
+  "zone": "Premium",
+  "alerts": {
+   "zone:Premium": "2026-12-17T09:29:13.973256+00:00"
+  }
  },
  "XAUUSD": {
-  "last_brief": "2026-12-16",
+  "last_brief": "2026-12-17",
   "h4_dir": "Bearish",
-  "zone": "Discount",
+  "zone": "Premium",
   "alerts": {
    "sweep:SSL:3652.43500": "2026-12-16T09:38:22.578728+00:00",
    "sweep:SSL:3641.61500": "2026-12-16T13:30:01.491116+00:00",
-   "sweep:SSL:3630.72000": "2026-12-16T15:54:58.517142+00:00"
+   "sweep:SSL:3630.72000": "2026-12-16T15:54:58.517142+00:00",
+   "zone:Premium": "2026-12-17T09:29:13.973256+00:00"
   }
  },
  "GER40": {
-  "last_brief": "2026-12-16",
+  "last_brief": "2026-12-17",
   "h4_dir": "Bearish",
   "zone": "Discount",
   "alerts": {}
@@ -24,8 +27,11 @@
  "SP500": {
   "last_brief": "2026-12-16",
   "h4_dir": "Bearish",
-  "zone": "Discount",
-  "alerts": {}
+  "zone": "Premium",
+  "alerts": {
+   "zone:Premium": "2026-12-17T09:29:13.973256+00:00",
+   "tap:supply:6994.40000:7053.20000": "2026-12-17T09:29:13.973256+00:00"
+  }
  },
  "US30": {
   "last_brief": "2026-12-16",
@@ -36,8 +42,10 @@
  "XAGUSD": {
   "last_brief": "2026-12-16",
   "h4_dir": "Bearish",
-  "zone": "Discount",
-  "alerts": {}
+  "zone": "Premium",
+  "alerts": {
+   "zone:Premium": "2026-12-17T09:29:13.973256+00:00"
+  }
  },
  "USDJPY": {
   "last_brief": "2026-12-16",
