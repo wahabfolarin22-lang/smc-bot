@@ -49,7 +49,7 @@
  "XAGUSD": {
   "last_brief": "2026-12-18",
   "h4_dir": "Bearish",
-  "zone": "Discount",
+  "zone": "Equilibrium (mid-range)",
   "alerts": {
    "zone:Premium": "2026-12-17T09:29:13.973256+00:00",
    "sweep:BSL:43.42600": "2026-12-17T10:16:08.432807+00:00"
