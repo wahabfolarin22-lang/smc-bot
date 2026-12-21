@@ -1,68 +1,47 @@
 {
  "NAS100": {
-  "last_brief": "2026-12-18",
+  "last_brief": "2026-12-21",
   "h4_dir": "Bearish",
   "zone": "Premium",
-  "alerts": {
-   "zone:Premium": "2026-12-17T09:29:13.973256+00:00",
-   "tap:supply:27217.50000:27757.20000": "2026-12-18T09:27:50.503739+00:00"
-  }
+  "alerts": {}
  },
  "XAUUSD": {
-  "last_brief": "2026-12-18",
+  "last_brief": "2026-12-21",
   "h4_dir": "Bearish",
   "zone": "Discount",
-  "alerts": {
-   "zone:Premium": "2026-12-17T09:29:13.973256+00:00"
-  }
+  "alerts": {}
  },
  "GER40": {
-  "last_brief": "2026-12-18",
+  "last_brief": "2026-12-21",
   "h4_dir": "Bearish",
   "zone": "Premium",
-  "alerts": {
-   "zone:Premium": "2026-12-17T16:21:50.912490+00:00"
-  }
+  "alerts": {}
  },
  "SP500": {
-  "last_brief": "2026-12-18",
+  "last_brief": "2026-12-21",
   "h4_dir": "Bearish",
   "zone": "Premium",
   "alerts": {
-   "zone:Premium": "2026-12-17T09:29:13.973256+00:00",
-   "tap:supply:6994.40000:7053.20000": "2026-12-17T09:29:13.973256+00:00",
-   "tap:supply:7100.20000:7132.00000": "2026-12-17T15:35:10.099303+00:00",
-   "sweep:BSL:7132.00000": "2026-12-17T15:35:10.099303+00:00"
+   "tap:supply:7334.80000:7386.80000": "2026-12-21T09:41:55.026984+00:00"
   }
  },
  "US30": {
-  "last_brief": "2026-12-18",
+  "last_brief": "2026-12-21",
   "h4_dir": "Bearish",
   "zone": "Premium",
-  "alerts": {
-   "zone:Premium": "2026-12-17T15:35:10.099303+00:00",
-   "tap:supply:48592.40000:48924.40000": "2026-12-17T15:35:10.099303+00:00",
-   "tap:supply:49267.80000:49447.60000": "2026-12-18T15:24:39.022281+00:00",
-   "sweep:BSL:49497.60000": "2026-12-18T16:05:56.865898+00:00"
-  }
+  "alerts": {}
  },
  "XAGUSD": {
   "last_brief": "2026-12-18",
-  "h4_dir": "Bearish",
+  "h4_dir": "Bullish",
   "zone": "Equilibrium (mid-range)",
-  "alerts": {
-   "zone:Premium": "2026-12-17T09:29:13.973256+00:00",
-   "sweep:BSL:43.42600": "2026-12-17T10:16:08.432807+00:00"
-  }
+  "alerts": {}
  },
  "USDJPY": {
   "last_brief": "2026-12-18",
   "h4_dir": "Bullish",
   "zone": "Premium",
-  "alerts": {
-   "zone:Discount": "2026-12-17T13:04:42.339588+00:00",
-   "tap:demand:161.33900:161.50200": "2026-12-17T13:04:42.339588+00:00"
-  }
+  "alerts": {}
  },
  "_meta": {}
 }
