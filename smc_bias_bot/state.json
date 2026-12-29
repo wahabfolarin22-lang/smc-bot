@@ -1,49 +1,46 @@
 {
  "NAS100": {
-  "last_brief": "2026-12-25",
-  "h4_dir": "Bearish",
+  "last_brief": "2026-12-29",
+  "h4_dir": "Bullish",
   "zone": "Premium",
-  "alerts": {
-   "zone:Premium": "2026-12-24T15:22:33.210671+00:00",
-   "sweep:BSL:28076.40000": "2026-12-25T15:26:32.845208+00:00"
-  }
+  "alerts": {}
  },
  "XAUUSD": {
-  "last_brief": "2026-12-25",
+  "last_brief": "2026-12-29",
   "h4_dir": "Bearish",
-  "zone": "Equilibrium (mid-range)",
+  "zone": "Discount",
   "alerts": {}
  },
  "GER40": {
-  "last_brief": "2026-12-25",
+  "last_brief": "2026-12-29",
   "h4_dir": "Bullish",
   "zone": "Premium",
   "alerts": {}
  },
  "SP500": {
-  "last_brief": "2026-12-25",
+  "last_brief": "2026-12-29",
+  "h4_dir": "Bullish",
+  "zone": "Discount",
+  "alerts": {
+   "zone:Discount": "2026-12-29T16:11:24.769683+00:00"
+  }
+ },
+ "US30": {
+  "last_brief": "2026-12-29",
   "h4_dir": "Bullish",
   "zone": "Premium",
   "alerts": {}
  },
- "US30": {
-  "last_brief": "2026-12-25",
-  "h4_dir": "Bullish",
-  "zone": "Premium",
-  "alerts": {
-   "sweep:BSL:50026.40000": "2026-12-23T15:27:58.033127+00:00"
-  }
- },
  "XAGUSD": {
-  "last_brief": "2026-12-25",
-  "h4_dir": "Bearish",
-  "zone": "Premium",
+  "last_brief": "2026-12-29",
+  "h4_dir": "Bullish",
+  "zone": "Discount",
   "alerts": {
-   "zone:Premium": "2026-12-24T15:22:33.210671+00:00"
+   "zone:Discount": "2026-12-29T16:11:24.769683+00:00"
   }
  },
  "USDJPY": {
-  "last_brief": "2026-12-25",
+  "last_brief": "2026-12-29",
   "h4_dir": "Bullish",
   "zone": "Premium",
   "alerts": {}
